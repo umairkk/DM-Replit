@@ -47,10 +47,9 @@ export function buildServiceSchema(page: SeoPageContent) {
       url: "https://umairaltaf.com",
       email: "info@umairaltaf.com",
     },
-    areaServed: {
-      "@type": "Place",
-      name: "Worldwide",
-    },
+    areaServed: page.path.startsWith("/usa-lead-generation/")
+      ? { "@type": "Country", name: "United States" }
+      : { "@type": "Place", name: "Worldwide" },
   };
 }
 
