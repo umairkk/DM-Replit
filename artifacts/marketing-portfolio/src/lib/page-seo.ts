@@ -3,7 +3,7 @@ const SITE_URL = "https://umairaltaf.com";
 const HOME_SEO = {
   title: "Umair Altaf — Google Ads & Meta Ads Consultant | Performance Marketing",
   description:
-    "Hire Umair Altaf — Google Ads consultant, Meta Ads expert & performance marketing specialist. $12M+ revenue generated, 10+ years experience. Book a free strategy call.",
+    "Hire Umair Altaf, a Google Ads and Meta Ads consultant helping US businesses generate qualified leads and grow ecommerce sales. Book a free strategy call.",
   path: "/",
   ogTitle: "Umair Altaf — Performance Marketing Consultant",
   ogDescription:
