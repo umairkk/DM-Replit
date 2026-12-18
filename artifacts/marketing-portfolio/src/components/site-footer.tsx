@@ -28,6 +28,7 @@ export function SiteFooter({ onBookCall }: SiteFooterProps) {
           <p>
             © {new Date().getFullYear()} Umair Altaf — Performance Marketing Consultant. All rights reserved.
           </p>
+          <a href="/blog/" className="hover:text-primary transition-colors underline-offset-4 hover:underline">Insights</a>
           <Link
             href="/privacy-policy"
             className="hover:text-primary transition-colors underline-offset-4 hover:underline"
