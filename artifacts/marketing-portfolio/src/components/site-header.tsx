@@ -138,6 +138,7 @@ export function SiteHeader({ scrolled, onNavigate }: SiteHeaderProps) {
                 {link.label}
               </button>
             ))}
+            <a href="/blog/" className="hover:text-foreground transition-colors whitespace-nowrap">Blog</a>
           </nav>
 
           <div className="flex items-center gap-2 shrink-0">
@@ -181,6 +182,8 @@ export function SiteHeader({ scrolled, onNavigate }: SiteHeaderProps) {
                   {link.label}
                 </button>
               ))}
+
+              <a href="/blog/" onClick={closeMobile} className="rounded-xl border border-white/8 bg-white/[0.03] px-3 py-3 text-left text-sm font-medium text-foreground hover:border-primary/30 hover:bg-primary/5 transition-colors">Blog</a>
 
               {/* Mobile services accordion */}
               <div className="col-span-2 rounded-xl border border-white/8 bg-white/[0.03] overflow-hidden">
